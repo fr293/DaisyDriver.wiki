@@ -1,0 +1,1 @@
+this page is about the assembly instructions
