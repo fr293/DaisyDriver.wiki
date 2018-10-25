@@ -25,6 +25,8 @@
 
 1. Wearing the safety gloves and glasses, position the metal plate on the 100◦C plate, and allow it to come to temperature. Note that thermal distortion of the plate may initially occur, which can be corrected by pressing down on the corners of the plate with the tweezers.
 
+![](https://cdn.hackaday.io/images/7495971528113588176.jpeg)
+
 1. Once the plate has come to temperature, place the PCB on it and wait for up to two minutes for it to heat up. During this time, thermal distortions can be corrected by pushing gently on the corners of the PCB, in the same manner as step 4. The solder paste may change slightly in appearance, and the fl􏰄ux may activate.
 
 1. Once the PCB has come to temperature on the 100◦C metal plate, transfer the PCB on the metal plate to the 350◦C hotplate. Correct thermal distortions as before, and observe the pads of the PCB carefully. The solder paste should begin to melt within 2 minutes, and be fully molten within 3. Any pads that do not re􏰄flow within 3 minutes can be corrected by hand using a rework station. Take care also that the silkscreen is not scorched before the PCB refl􏰄ows; if this occurs, then a redesign of the board may be necessary.
@@ -34,3 +36,5 @@
 1. Repeat steps 1-7 with all further PCBs to be soldered, then turn off􏰃 the hotplates and allow them to cool. Wash the PCBs with isopropanol and allow to dry.
 
 1. Solder any remaining through-hole components in by hand.
+
+![](https://cdn.hackaday.io/images/7145591528113705539.jpeg)
