@@ -1,11 +1,13 @@
-DaisyDriver is composed of modular units, each of which can operate separately or as part of a chain, connected by cables. Chained operation is useful to extend the number of axes that can be operated simultaneously. **When operating modules in a chain, it is essential that the chain is not altered whilst power is applied, otherwise damage can easily result to the modules.**
+DaisyDriver is composed of modular units, each of which can operate separately or as part of a chain, connected by cables. Chained operation is useful to extend the number of axes that can be operated simultaneously. **When operating modules in a chain, it is essential that the chain is not broken or added to whilst power is applied, otherwise damage can result to the modules.**
 
-When adding motors to an existing setup, first site the modules at each group of motors, and then connect them with cables, noting the order that they have been placed in as their logical address is calculated based on their physical position in the chain.
+When adding motors to an existing setup, first site the modules at each group of motors. Once the modules are secured in place, they can be connected with cables. **It is important that modules are joined in order, i.e. cables always run from the OUT port of one module to the IN port of another.**  Once the modules have been connected in a chain, the start of the chain (the module at one end of the chain which outputs to the remainder of the chain) can be connected to a computer using a USB A to Micro B cable. The power cable can be plugged into any of the units, though it is often convenient to connect it to the start of the chain. 
+
+When power is applied, all the units in the chain should blink their status indicator LEDs in the sequence Red-Green-Blue. Each unit will then momentarily turn its status indicator Red to indicate that it is waiting to be initialised, before blinking Green a number of times corresponding to the module's physical position in the chain, which is also its logical address. 
 
 Once the chain has been powered on successfully, it is ready to be controlled.
 
 DaisyDriver can be controlled in one of two modes: **Serial Command** or **GUI**.
 
-**Serial Command** is the basic mode of control, . More detail is available on the [[Serial Command page|DaisyDriver Serial Interface]].
+**Serial Command** offers control of a chain of DaisyDrivers through a command line interface. More detail is available on the [[Serial Command page|DaisyDriver Serial Interface]].
 
 The DaisyDriver GUI is a specialised graphic interface for using the DaisyDriver with a [WaterScope](https://github.com/rwb27/openflexure_microscope) for time lapse microscopy. More detail is available on the [[GUI page|DaisyDriver GUI]].
