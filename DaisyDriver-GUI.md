@@ -1,1 +1,1 @@
-this page is about the daisy driver gui
+[DaisyDriver GUI](https://github.com/OpenDaisy-Microscopy/DaisyGUI) offers a graphical interface for using the DaisyDriver in combination with a [WaterScope](https://github.com/rwb27/openflexure_microscope) for time-lapse imaging. 
