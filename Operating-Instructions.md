@@ -1,4 +1,14 @@
-![spogger](https://github.com/fr293/DaisyDriver/blob/master/board%20features/board_CAD_numbered_features.png)
+![DaisyDriver Features](https://github.com/fr293/DaisyDriver/blob/master/board%20features/board_CAD_numbered_features.png)
+1. USB micro B connector
+1. ISP 6 header
+1. Status LED
+1. SPI header
+1. Motor connector
+1. OUT chain connector
+1. IN chain connector
+1. Power connector
+***
+
 DaisyDriver is composed of modular units, each of which can operate separately or as part of a chain, connected by cables. Chained operation is useful to extend the number of axes that can be operated simultaneously. **When operating modules in a chain, it is essential that the chain is not broken or added to whilst power is applied, otherwise damage can result to the modules.**
 
 When adding motors to an existing setup, first site the modules at each group of motors. Once the modules are secured in place, they can be connected with cables. **It is important that modules are joined in order, i.e. cables always run from the OUT port of one module to the IN port of another.**  Once the modules have been connected in a chain, the start of the chain (the module at one end of the chain which outputs to the remainder of the chain) can be connected to a computer using a USB A to Micro B cable. The power cable can be plugged into any of the units, though it is often convenient to connect it to the start of the chain. 
